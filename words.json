@@ -1,0 +1,31 @@
+{
+ "id": "uvas",
+ "what": "Vertical video of 15 to 20 s for New Year's Eve in Spain: one riddle and its answer. In Spain people eat twelve grapes at midnight. On the screen: two clocks at twelve, whose hour marks are twelve green grapes; three seconds to think, with a countdown; then the map of Spain and Portugal, the camera goes down to Tui, a car crosses the bridge over the border and the clock goes back one hour, from 0:20 to 23:20; it moves on to twelve again. The voice is calm.",
+ "beats": [
+  {
+   "picture": "two clocks at twelve",
+   "say": "En Nochevieja, ¿cómo tomas las uvas dos veces a las doce?",
+   "screen": "En Nochevieja, ¿cómo tomas las uvas dos veces a las doce?"
+  },
+  {
+   "picture": "the same; then 3, 2, 1 while the grapes go one by one, without voice",
+   "say": "Sin salir de la Península.",
+   "screen": "Sin salir de la Península"
+  },
+  {
+   "picture": "the map comes near Tui, on the border; the clock says twelve; a car leaves over the bridge",
+   "say": "Las tomas en Tui y cruzas a Portugal.",
+   "screen": "Tui · Portugal · 0:00"
+  },
+  {
+   "picture": "when the car crosses, the clock goes back one hour, 0:20 to 23:20, and then moves on to twelve",
+   "say": "Allí es una hora menos: a las doce, repites.",
+   "screen": "Una hora menos: 23:20"
+  },
+  {
+   "picture": "four small drawings of other riddles and the address, large",
+   "say": "Entra en esta web: cada día, un acertijo nuevo.",
+   "screen": "Uno nuevo cada día en cesio.es/acertijos"
+  }
+ ]
+}
