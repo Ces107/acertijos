@@ -1,0 +1,45 @@
+<!doctype html><meta charset="utf-8"><title>gallo</title>
+<style>
+/* same print as cesio.es/acertijos: maroon ground, black, paper, one red */
+@font-face{font-family:Besley;src:url(besley.ttf);font-weight:400 900}
+:root{--f:#5a1a1a;--k:#120b0b;--p:#f6eeec;--r:#d8402f;--v:#7b2f2c}
+*{margin:0;box-sizing:border-box}body{width:1080px;height:1920px;overflow:hidden;background:var(--f);font-family:Besley}
+#S{position:absolute;left:0;top:0;width:1080px;height:1920px;display:block}text{font-family:Besley;font-weight:800;text-anchor:middle}
+.s{fill:var(--p)}.k{fill:var(--k)}.r{fill:var(--r)}.v{fill:var(--v)}.cd{fill:var(--k)}.cl,.cp{fill:var(--p)}use.s,use.k{stroke:var(--f);stroke-width:2.6}.pto{fill:var(--r);stroke:var(--p);stroke-width:5}.caja,.hilo,.orla{fill:none}.caja{stroke:#a4605a;stroke-width:2.5}.orla{stroke:var(--k);stroke-width:5}.hilo{stroke:var(--p);stroke-width:9}
+.via,.tz,.ag,.raya{fill:none}.via{stroke:var(--p);stroke-width:12;stroke-dasharray:34 22}.tz{stroke:var(--k);stroke-width:6}.ag{stroke:var(--k);stroke-width:13;stroke-linecap:round}
+</style><svg id="S" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg"></svg><script src="mini.js"></script><script>
+const S = document.getElementById('S'), E = (x) => { x = Math.min(1, Math.max(0, x)); return x * x * x * (x * (6 * x - 15) + 10); }, R = (t, a, b) => E((t - a) / (b - a)), f = (x) => x.toFixed(2);
+const text = (x, y, z, s, c = 'var(--p)', o = 1) => o <= 0 ? '' : `<text x="${x}" y="${y}" font-size="${z}" fill="${c}" opacity="${f(o)}">${s}</text>`;
+const meas = document.createElement('canvas').getContext('2d'), wide = (s, z) => { meas.font = `800 ${z}px Besley`; return meas.measureText(s).width; };
+const tag = (x, y, z, s, o = 1, bg = 'var(--k)', c = 'var(--p)') => { if (o <= 0) { return ''; } const w = wide(s, z) + z * .8, h = z * 1.5; return `<g opacity="${f(o)}"><rect x="${f(x - w / 2)}" y="${f(y - h / 2)}" width="${f(w)}" height="${f(h)}" rx="8" fill="${bg}"/>${text(x, y + z * .34, z, s, c)}</g>`; };
+const X = (lon) => 110 + (lon * 85.183 + 810) * .699, Y = (lat) => 476 + (4910 - lat * 111.2) * .699, PL = [[-5.8184, 40.3728], [-1.5086, 40.9965]].map(([a, b]) => [X(a), Y(b)]);
+window.TIMES = [[.12, 1.9], [2.2, 4.4], [4.65, 6.8], [10.1, 12.8], [14, 16.8]];
+const U = [[.56, .71, .76], [.54, .59, .75]], WORDS = [['canta', 'el', 'gallo'], ['el', 'gallo', 'canta']], NAME = ['Cantagallo', 'Gallocanta'], PROV = ['Salamanca', 'Zaragoza'], Z = 78, ROW = [1330, 1460];
+window.plan = () => { const T = TIMES; return { think: [T[2][1] + .1, T[3][0] - .35], join: [T[3][0] - .15, T[3][0] + .6], end: T[4][0] - .3, stop: T[4][1] + 1.5, map: T[1][1], go: T[1][0] + 1.4, back: T[2][1], on: T[3][0], twelve: T[3][0] + 1.6 }; };
+window.draw = (t) => {
+  const T = TIMES, P = plan(), M = MINI[1], e = R(t, P.end, P.end + .4), un = 1 - R(t, P.join[0] - .1, P.join[0] + .25); let s = '';
+  if (e < 1) {
+    s += ['¿Cómo se llaman', 'estos dos pueblos?'].map((x, i) => text(540, 330 + i * 104, 92, x)).join('');
+    s += `<svg x="110" y="476" overflow="visible" width="860" height="751.6" viewBox="${M.vb}">${M.svg}</svg>`;
+    s += text(540, 1590, 23, 'Mapa: ign.es (CC BY 4.0)');
+    const mid = (i) => [[X(-6.05), Y(40.83)], [X(-1.05), Y(41.55)]][i];
+    for (const i of [0, 1]) {
+      const [a, b] = T[i + 1], said = R(t, a + .15, a + .45), j = R(t, P.join[i], P.join[i] + .55), [mx, my] = mid(i);
+      s += text(f(mx), f(my + 20), 58, '?', 'var(--p)', un) + tag(mx + (i ? 30 : 40), my + (i ? -112 : -86), 44, PROV[i], said * (1 - j));
+      // the tiles: they come with the voice; in the answer «el» goes and the other two close into one name
+      const W = WORDS[i].map((w) => wide(w, Z) + Z * .55), g = 14, y = ROW[i]; let x = 540 - (W[0] + W[1] + W[2] + 2 * g) / 2; const el = i ? 0 : 1, full = W.reduce((p, q, k) => p + (k === el ? 0 : q), 0); let nx = 540 - full / 2; const h = Z * 1.42;
+      WORDS[i].forEach((w, k) => { const o = R(t, a + (b - a) * U[i][k] - .12, a + (b - a) * U[i][k] + .1), up = (1 - o) * 26, gone = k === el, from = x, to = gone ? from : nx, px = from + (to - from) * j; if (!gone) { nx += W[k]; } x += W[k] + g; const op = o * (gone ? 1 - R(j, 0, .45) : 1); if (op > 0) { s += `<g opacity="${f(op * (1 - R(j, .97, 1)))}" transform="translate(${f(px)} ${f(y - h / 2 + up)})"><rect width="${f(W[k])}" height="${f(h)}" rx="8" fill="${w === 'gallo' ? 'var(--r)' : w === 'canta' ? 'var(--p)' : 'var(--k)'}"/>${text(f(W[k] / 2), f(h / 2 + Z * .3), Z, w, w === 'canta' ? 'var(--k)' : 'var(--p)')}</g>`; } });
+      if (j > .9) { const c = i ? ['Gallo', 'canta'] : ['Canta', 'gallo'], w0 = W[i ? 1 : 0], w1 = W[2], x0 = 540 - (w0 + w1) / 2, col = (w) => /gallo/i.test(w) ? ['var(--r)', 'var(--p)'] : ['var(--p)', 'var(--k)'];
+        s += `<g opacity="${f(R(j, .9, .97))}"><rect x="${f(x0)}" y="${f(y - h / 2)}" width="${f(w0)}" height="${f(h)}" fill="${col(c[0])[0]}"/><rect x="${f(x0 + w0 - 1)}" y="${f(y - h / 2)}" width="${f(w1)}" height="${f(h)}" fill="${col(c[1])[0]}"/><text x="${f(x0 + w0 - Z * .1)}" y="${f(y + Z * .3)}" font-size="${Z}" fill="${col(c[0])[1]}" style="text-anchor:end">${c[0]}</text><text x="${f(x0 + w0 + Z * .1)}" y="${f(y + Z * .3)}" font-size="${Z}" fill="${col(c[1])[1]}" style="text-anchor:start">${c[1]}</text></g>`; }
+      const d = R(t, P.join[i] + .35, P.join[i] + .8), [px, py] = PL[i]; if (d > 0) { s += `<circle cx="${f(px)}" cy="${f(py)}" r="${f(15 * d)}" class="pto"/>` + tag(px + (i ? 84 : 0), py + 66, 46, NAME[i], d); }
+    }
+    if (t >= P.think[0] && un > 0) { const n = (t - P.think[0]) / ((P.think[1] - P.think[0]) / 3), i = Math.min(2, Math.floor(n)), k = n - i, o = Math.min(1, k / .12) * (i < 2 ? Math.min(1, (1 - k) / .12) : 1) * un; s += `<g opacity="${f(o)}"><circle cx="500" cy="905" r="108" fill="var(--k)"/>${text(500, 964, 168, String(3 - i))}</g>`; }
+  }
+  if (e > 0) {
+    s += `<g opacity="${f(e)}"><rect width="1080" height="1920" fill="var(--f)"/>` + text(540, 480, 76, 'Uno nuevo cada día en') + text(540, 612, 104, 'cesio.es/acertijos', '#ff8f7d');
+    [6, 2, 9, 11].forEach((n, i) => { const M = MINI[n], o = R(t, P.end + .25 + i * .13, P.end + .65 + i * .13); s += `<svg x="${100 + (i % 2) * 470}" y="${760 + (i >> 1) * 360}" width="410" height="300" overflow="visible" viewBox="${M.vb}" opacity="${f(o)}">${n === 6 ? `<g transform="rotate(180 605 507)">${M.svg}</g>` : M.svg}</svg>`; }); s += '</g>';
+  }
+  S.innerHTML = `<defs>${DEFS}</defs><rect width="1080" height="1920" fill="var(--f)"/>` + s;
+};
+draw(0);
+</script>

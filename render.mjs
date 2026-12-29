@@ -1,0 +1,14 @@
+// node render.mjs still [t..] | film : pictures of film.html at each instant, headless. still -> frames.jpg and cover.jpg, film -> NAME.mp4 (needs ffmpeg and work/sound.wav)
+import { createRequire } from 'module'; import { existsSync, readFileSync, writeFileSync, mkdirSync } from 'fs'; import { spawn } from 'child_process'; import { fileURLToPath, pathToFileURL } from 'url'; import path from 'path';
+const { chromium } = createRequire(import.meta.url)(process.env.PLAYWRIGHT || 'playwright-core'), R = fileURLToPath(new URL('./', import.meta.url)), b = await chromium.launch({ headless: true, executablePath: process.env.CHROMIUM || undefined }), p = await b.newPage({ viewport: { width: 1080, height: 1920 } });
+p.on('pageerror', (e) => { console.log('ERROR', e.message); process.exitCode = 1; }); await p.goto(pathToFileURL(path.join(R, 'film.html')).href); await p.evaluate(() => document.fonts.load('800 40px Besley')); const NAME = process.env.NAME || 'uvas';
+if (existsSync(R + 'work/times.json')) { await p.evaluate((T) => { window.TIMES = T; }, JSON.parse(readFileSync(R + 'work/times.json', 'utf8'))); }
+const P = await p.evaluate(() => plan()), shot = async (t, q = 96) => { await p.evaluate((t) => draw(t), t); return p.screenshot({ type: 'jpeg', quality: q }); }; console.log(JSON.stringify(P));
+if (process.argv[2] === 'film') {
+  const n = Math.round(P.stop * 30), f = spawn('ffmpeg', ['-v', 'error', '-y', '-f', 'image2pipe', '-c:v', 'mjpeg', '-r', '30', '-i', '-', '-i', R + 'work/sound.wav', '-c:v', 'libx264', '-preset', 'slow', '-crf', '17', '-maxrate', '3500k', '-bufsize', '7M', '-pix_fmt', 'yuv420p', '-vf', 'scale=in_range=pc:out_range=tv:out_color_matrix=bt709', '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709', '-c:a', 'aac', '-b:a', '160k', '-movflags', '+faststart', '-shortest', R + NAME + '.mp4'], { stdio: ['pipe', 'inherit', 'inherit'] });
+  for (let i = 0; i < n; i++) { if (!f.stdin.write(await shot(i / 30))) { await new Promise((r) => f.stdin.once('drain', r)); } } f.stdin.end(); await new Promise((r) => f.on('close', r)); console.log(n, 'frames');
+} else {
+  const ts = process.argv.slice(3).map(Number), L = ts.length ? ts : [0, P.go, P.map + .1, P.map + 1.6, P.back + .05, P.think[0] + .5, P.think[1] - .5, P.join[0] + .3, P.join[0] + .7, P.join[1] + .3, P.twelve + .4, P.stop - .2]; writeFileSync(R + 'cover.jpg', await shot(0, 92)); const im = []; for (const t of L) { im.push((await shot(t)).toString('base64')); }
+  await p.setViewportSize({ width: 6 * 330, height: Math.ceil(L.length / 6) * 582 }); await p.setContent(`<body style="margin:0;width:1980px;display:flex;flex-wrap:wrap;gap:6px;background:#fff">${im.map((x) => `<img src="data:image/jpeg;base64,${x}" width="324" height="576">`).join('')}`); writeFileSync(R + 'frames.jpg', await p.screenshot({ type: 'jpeg', quality: 88 })); console.log(L.map((x) => x.toFixed(1)).join(' '));
+}
+await b.close();

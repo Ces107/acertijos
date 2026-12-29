@@ -1,0 +1,13 @@
+{
+ "id": "gallo",
+ "what": "Vertical video of 15 to 20 s in Spanish: one riddle with the map of Spain and its answer. On the screen from the first moment: the question and the map, with two provinces in black, Salamanca and Zaragoza. Below the map, the clues as they are said, word by word on wooden-type tiles: «canta el gallo» for Salamanca, «el gallo canta» for Zaragoza. After line 3, about three seconds of silence with a 3, 2, 1. Then «el» goes and the tiles close into the two names, CANTAGALLO and GALLOCANTA, and each village shows its place on the map. The voice is calm.",
+ "think": 2,
+ "gaps": [0.12, 0.3, 0.25, 3.3, 1.2],
+ "beats": [
+  { "picture": "map with two provinces in black", "say": "¿Cómo se llaman estos dos pueblos?", "screen": "¿Cómo se llaman estos dos pueblos?" },
+  { "picture": "Salamanca lights up; tiles: canta, el, gallo", "say": "En el de Salamanca, canta el gallo.", "screen": "Salamanca: canta el gallo" },
+  { "picture": "Zaragoza lights up; tiles: el, gallo, canta; then 3, 2, 1 without voice", "say": "En el de Zaragoza, el gallo canta.", "screen": "Zaragoza: el gallo canta" },
+  { "picture": "the tiles close into the two names and two points appear on the map", "say": "Cantagallo y Gallocanta. Los dos existen.", "screen": "Cantagallo · Gallocanta" },
+  { "picture": "four small drawings of other riddles and the address, large", "say": "Entra en esta web: cada día, un acertijo nuevo.", "screen": "Uno nuevo cada día en cesio.es/acertijos" }
+ ]
+}
