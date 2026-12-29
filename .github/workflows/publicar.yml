@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
   schedule: [{ cron: '7 23 * * *' }, { cron: '41 23 * * *' }, { cron: '20 2 * * *' }, { cron: '10 6 * * *' }]
 permissions: { contents: read, pages: write, id-token: write }
-concurrency: { group: pages, cancel-in-progress: true }
+concurrency: { group: pages, cancel-in-progress: false }
 jobs:
   publicar:
     runs-on: ubuntu-latest
