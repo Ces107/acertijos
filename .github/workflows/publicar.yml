@@ -1,0 +1,19 @@
+name: publicar
+# Every night just after 00:00 in Spain (twice, because GitHub may be late or skip one) and on every push: only the riddles already out go into the site.
+on:
+  push: { branches: [main] }
+  workflow_dispatch:
+  schedule: [{ cron: '7 23 * * *' }, { cron: '41 23 * * *' }, { cron: '20 2 * * *' }, { cron: '10 6 * * *' }]
+permissions: { contents: read, pages: write, id-token: write }
+concurrency: { group: pages, cancel-in-progress: true }
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    environment: { name: github-pages, url: '${{ steps.d.outputs.page_url }}' }
+    steps:
+      - uses: actions/checkout@v4
+      - run: node build.mjs
+      - uses: actions/upload-pages-artifact@v3
+        with: { path: site }
+      - id: d
+        uses: actions/deploy-pages@v4

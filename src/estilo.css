@@ -1,0 +1,73 @@
+/* Otl Aicher · Rothko, the Seagram murals (maroon #5a1a1a, black #120b0b) and paper · Besley, a wood-type Clarendon · one touch and the print changes · the riddle is the map itself */
+@font-face{font-family:Besley;src:url(besley.woff2) format('woff2');font-weight:400 900;font-display:swap}
+:root{--f:#5a1a1a;--k:#120b0b;--p:#f6eeec;--r:#d8402f;--v:#7b2f2c}
+*{box-sizing:border-box;margin:0}
+html{background:var(--f);color:var(--p);font:500 17px/1.4 Besley,Georgia,serif;-webkit-text-size-adjust:100%;scroll-snap-type:y proximity;scroll-behavior:smooth}
+a{color:inherit;text-underline-offset:.2em;text-decoration-thickness:1px}
+.defs{position:absolute;width:0;height:0}
+.ac{min-height:100vh;min-height:100svh;scroll-snap-align:start;display:flex;flex-direction:column;padding:14px 20px max(18px,env(safe-area-inset-bottom));max-width:1240px;margin:0 auto;content-visibility:auto;contain-intrinsic-size:auto calc(100svh - 34px)}
+.ac+.ac{border-top:1px solid var(--v)}
+.cab{display:flex;justify-content:space-between;align-items:baseline;gap:16px;font-size:14px;line-height:1.3;margin-bottom:6px}
+.cab h1,.cab .volver{font-size:16px;font-weight:700}
+.cab a{text-decoration:none}
+.dib{flex:1 1 0;min-height:150px;display:flex;align-items:center;justify-content:center}
+.dib svg{width:100%;height:100%;max-height:52svh;display:block}
+.txt{padding-top:10px}
+.tit{font-size:15px;font-weight:700;line-height:1.3;color:#e9b9ae;margin-bottom:6px}
+.tit a{text-decoration:none}
+.q{font-size:clamp(19px,5.35vw,27px);line-height:1.32;font-weight:600;text-wrap:pretty}
+.bot{display:flex;gap:10px;margin-top:16px}
+summary,.env,.sig{font:700 18px/1 Besley,Georgia,serif;list-style:none;cursor:pointer;border-radius:4px;padding:17px 18px;text-align:center;border:2px solid var(--p);background:none;color:var(--p);-webkit-tap-highlight-color:transparent}
+summary::-webkit-details-marker{display:none}
+summary{background:var(--p);color:var(--k)}
+details{flex:1}
+.env,.sig{flex:none;text-decoration:none}
+:focus-visible{outline:3px solid var(--r);outline-offset:3px}
+.on .q{font-size:15px;line-height:1.4;font-weight:500}
+details[open] summary{display:none}
+details[open] .r1{font-size:clamp(27px,8vw,44px);line-height:1.12;font-weight:800;text-wrap:balance}
+.r2{margin-top:8px;font-size:16px;line-height:1.42}
+.lib{margin-top:12px;font-size:14px;line-height:1.4;color:#e9b9ae}
+.on .bot{flex-wrap:wrap}.on details{flex:1 1 100%}.on .env,.on .sig{flex:1;padding:14px 10px;font-size:16px}
+.sig{display:none}.on .sig{display:block}
+/* the drawings */
+svg text{font-family:Besley,Georgia,serif;font-weight:800}
+.s{fill:var(--p)}.k{fill:var(--k)}.r{fill:var(--r)}.p{fill:var(--p)}.v{fill:var(--v)}.v2{fill:#cfa8a1}
+use.s,use.k,use.r{stroke:var(--f);stroke-width:2.6;stroke-linejoin:round}
+.cd{fill:var(--k)}.cl,.cp{fill:var(--p)}
+.dib .cd{paint-order:stroke;stroke:var(--p);stroke-width:9px;stroke-linejoin:round}
+.dib .cp{paint-order:stroke;stroke:var(--f);stroke-width:9px;stroke-linejoin:round}
+.dib .cl{paint-order:stroke;stroke:var(--k);stroke-width:9px;stroke-linejoin:round}
+.reloj{stroke:var(--k);stroke-width:6}.borde{stroke:var(--p);stroke-width:4}
+.caja,.iso,.hilo,.guia,.via,.viar,.viac,.fina,.raya,.corte,.hueco,.tz,.ag,.orla{fill:none}
+.caja{stroke:#a4605a;stroke-width:2.5}
+.pto{fill:var(--r);stroke:var(--p);stroke-width:5}
+.iso{stroke:var(--r);stroke-width:4;stroke-dasharray:3 9;stroke-linecap:round}
+.hilo{stroke:var(--p);stroke-width:9}
+.guia{stroke:var(--k);stroke-width:3;stroke-dasharray:12 10}
+.via{stroke:var(--p);stroke-width:12;stroke-dasharray:34 22}.viac{stroke:var(--r);stroke-width:7}.viar{stroke:var(--r);stroke-width:9;stroke-linecap:round}.fina{stroke:var(--k);stroke-width:2.5}
+.raya{stroke:var(--r);stroke-width:9;stroke-linejoin:round}.corte{stroke:var(--f);stroke-width:2.6}
+.hueco{stroke:var(--k);stroke-width:12}.orla{stroke:var(--k);stroke-width:5}
+.tz{stroke:var(--k);stroke-width:6}.ag{stroke:var(--k);stroke-width:13;stroke-linecap:round}
+.pan{fill:var(--p);stroke:var(--k);stroke-width:5}.vin{fill:var(--r);stroke:var(--k);stroke-width:5}
+.c0{fill:var(--p)}.c1{fill:var(--k)}.c2{fill:var(--r)}.c3{fill:#d9a19a}
+use.c0,use.c1,use.c2,use.c3{stroke:var(--f);stroke-width:2.6}
+.dib svg .a{opacity:0;transition:opacity .5s .1s}.dib svg .q{font:inherit;transition:opacity .25s}
+.on .dib svg .a{opacity:1}.on .dib svg .q{opacity:0}
+.vuelta,.espejo{transform-box:view-box;transform-origin:50% 45%;transition:transform 1.1s cubic-bezier(.6,0,.2,1)}
+.vuelta{transform:rotate(180deg)}.espejo{transform:scaleX(-1)}
+.on .vuelta,.on .espejo{transform:none}
+.on .dib svg:has(.vuelta) .a,.on .dib svg:has(.espejo) .a{transition-delay:1s}
+/* all of them, small */
+.todos{scroll-snap-align:start;max-width:1240px;margin:0 auto;padding:44px 20px 30px;border-top:1px solid var(--v)}
+.todos h2{font-size:26px;line-height:1.2;font-weight:800;margin-bottom:6px}
+.hoja{display:grid;grid-template-columns:repeat(auto-fill,minmax(148px,1fr));gap:26px 18px;margin-top:22px;padding:0;list-style:none}
+.hoja a{display:block;text-decoration:none;font-size:15px;font-weight:600;line-height:1.3}
+.hoja svg{width:100%;height:118px;display:block;margin-bottom:8px}.hoja .a{display:none}
+.hoja a:hover{color:#ffb3a5}
+footer{max-width:1240px;margin:0 auto;padding:24px 20px 50px;font-size:14px;line-height:1.5;color:#e9b9ae}footer p{max-width:64ch;margin-bottom:8px}
+@media(min-width:860px){
+ .ac{display:grid;grid-template:auto 1fr/minmax(0,1.35fr) minmax(330px,1fr);column-gap:52px;padding:24px 40px 40px;contain-intrinsic-size:auto calc(100svh - 66px)}
+ .cab{grid-column:1/3}.dib svg{max-height:82vh}.txt{align-self:center;padding:0}.q{font-size:28px}.on .q{font-size:17px}.on details{flex-basis:100%}.r2{font-size:18px}.hoja{grid-template-columns:repeat(auto-fill,minmax(190px,1fr))}.hoja svg{height:150px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}

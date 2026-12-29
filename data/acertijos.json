@@ -1,0 +1,362 @@
+[
+ {
+  "n": 1,
+  "s": "canta-el-gallo",
+  "t": "Canta el gallo",
+  "q": "En un pueblo de Salamanca, canta el gallo. En otro de Zaragoza, el gallo canta. ¿Cómo se llaman los dos pueblos?",
+  "a": "Cantagallo y Gallocanta",
+  "w": "Cantagallo está al lado de Béjar. Gallocanta, junto a la laguna que lleva su nombre."
+ },
+ {
+  "n": 2,
+  "s": "las-uvas-dos-veces",
+  "t": "Las uvas dos veces",
+  "q": "En Nochevieja tomo las uvas a las doce en mi casa. Luego cojo el coche y, sin salir de la Península, las tomo otra vez a las doce de esa misma noche. ¿Cómo lo hago?",
+  "a": "Cruzo a Portugal",
+  "w": "Allí es una hora menos. Desde Badajoz, Tui o Ayamonte se llega en unos minutos."
+ },
+ {
+  "n": 3,
+  "s": "cuatro-iniciales",
+  "t": "Cuatro iniciales",
+  "q": "Sigue la línea de la provincia 1 a la 4 y coge la primera letra de cada una. Sale lo que hay en muchas copas en Nochevieja. ¿Qué es?",
+  "a": "Cava",
+  "w": "Ciudad Real, Albacete, Valencia y Alicante."
+ },
+ {
+  "n": 4,
+  "s": "el-ultimo-sol-del-ano",
+  "t": "El último sol del año",
+  "q": "El 31 de diciembre, ¿dónde se pone más tarde el sol: en A Coruña o en Cádiz?",
+  "a": "En Cádiz",
+  "w": "Unos doce minutos más tarde, aunque A Coruña está más al oeste. En invierno, cuanto más al sur, más largo es el día. En junio pasa al revés."
+ },
+ {
+  "n": 5,
+  "s": "seis-provincias-pintadas",
+  "t": "Seis provincias pintadas",
+  "q": "Álava, Granada, Málaga, Navarra, Las Palmas y Salamanca. Los nombres de estas seis provincias tienen algo que no tiene el de ninguna otra. ¿Qué es?",
+  "a": "Su única vocal es la A",
+  "w": "Las demás provincias llevan por lo menos dos vocales distintas."
+ },
+ {
+  "n": 6,
+  "s": "el-mapa-boca-abajo",
+  "t": "El mapa boca abajo",
+  "q": "Este mapa de España está boca abajo. ¿Qué capital de provincia es el punto?",
+  "a": "Zaragoza",
+  "w": "Al darle la vuelta, el punto queda arriba y a la derecha, a medio camino entre Madrid y Barcelona."
+ },
+ {
+  "n": 7,
+  "s": "cuantos-colores",
+  "t": "¿Cuántos colores?",
+  "q": "Quiero pintar el mapa de provincias sin que dos vecinas lleven el mismo color. ¿Cuántos colores necesito, como mínimo?",
+  "a": "Cuatro",
+  "w": "Mira Madrid: la rodean cinco provincias, y cada una toca a la siguiente. Ese anillo ya pide tres colores, y Madrid necesita otro."
+ },
+ {
+  "n": 8,
+  "s": "la-suma-de-pueblos",
+  "t": "La suma de pueblos",
+  "q": "Dos Hermanas está en Sevilla. Tres Cantos, en Madrid. El pueblo que hace la suma está en Zaragoza, y su apellido se come con el vermú. ¿Cuál es?",
+  "a": "Cinco Olivas",
+  "w": "Es un pueblo a la orilla del Ebro."
+ },
+ {
+  "n": 9,
+  "s": "falta-una-frontera",
+  "t": "Falta una frontera",
+  "q": "A este mapa de provincias le falta una frontera. ¿Entre qué dos provincias?",
+  "a": "Entre Cuenca y Guadalajara",
+  "w": "Comparten más de 200 kilómetros de frontera."
+ },
+ {
+  "n": 10,
+  "s": "cinco-capitales-en-linea",
+  "t": "Cinco capitales en línea",
+  "q": "Cinco capitales de provincia están casi en línea recta, de norte a sur. La del medio es Madrid. ¿Cuáles son las otras cuatro?",
+  "a": "Santander, Burgos, Jaén y Granada",
+  "w": "De la primera a la última hay casi 700 kilómetros de norte a sur. De este a oeste, las cinco caben en 18."
+ },
+ {
+  "n": 11,
+  "s": "la-provincia-con-un-agujero",
+  "t": "La provincia con un agujero",
+  "q": "Esta provincia tiene un agujero: es un trozo de otra. ¿Qué provincia es, y de quién es el agujero?",
+  "a": "Es Álava, y el agujero es de Burgos",
+  "w": "Es el condado de Treviño. Está rodeado de Álava por todas partes y pertenece a Burgos."
+ },
+ {
+  "n": 12,
+  "s": "de-portugal-a-francia",
+  "t": "De Portugal a Francia",
+  "q": "Quiero ir andando de Portugal a Francia y pisar las menos provincias posibles. ¿Cuántas son?",
+  "a": "Cinco",
+  "w": "Por ejemplo: Zamora, Valladolid, Burgos, Álava y Gipuzkoa. Hay otras formas de hacerlo con cinco, pero ninguna con cuatro."
+ },
+ {
+  "n": 13,
+  "s": "me-quedo-sin-playa",
+  "t": "Me quedo sin playa",
+  "q": "Soy una provincia con mar. Si me cambian una sola letra, me convierto en otra provincia y me quedo sin playa. ¿Cuáles somos?",
+  "a": "Valencia y Palencia",
+  "w": "Valencia tiene mar. Palencia está en Castilla y León."
+ },
+ {
+  "n": 14,
+  "s": "entra-lugo",
+  "t": "Entra Lugo",
+  "q": "El 31 de diciembre de 2026, a las doce de la noche, Gipuzkoa se queda, La Rioja se va y en su sitio entra Lugo. ¿De qué estoy hablando?",
+  "a": "Del cambio de año",
+  "w": "Son los números con los que empiezan sus códigos postales. Gipuzkoa es el 20, La Rioja el 26 y Lugo el 27: el 2026 pasa a ser el 2027."
+ },
+ {
+  "n": 15,
+  "s": "siempre-hacia-el-este",
+  "t": "Siempre hacia el este",
+  "q": "Salgo en barco de una playa de Nueva York y cruzo el Atlántico siempre hacia el este, sin desviarme ni al norte ni al sur. ¿A qué país llego?",
+  "a": "A Portugal",
+  "w": "Nueva York está más al sur de lo que parece: a la altura de Madrid."
+ },
+ {
+  "n": 16,
+  "s": "la-capital-mas-cercana",
+  "t": "La capital más cercana",
+  "q": "Desde Palma, en línea recta, ¿qué capital está más cerca: Andorra la Vella, Argel, Madrid o Roma?",
+  "a": "Argel",
+  "w": "Está a 315 kilómetros. Andorra la Vella, a 340. Madrid, a 549. Roma, a 868."
+ },
+ {
+  "n": 17,
+  "s": "pan-y-vino",
+  "t": "Pan y vino",
+  "q": "En toda España hay cuatro municipios que acaban en «del Pan» y cuatro que acaban en «del Vino». Los ocho están en la misma provincia. ¿Cuál es?",
+  "a": "Zamora",
+  "w": "Gallegos, Muelas, Palacios y Villaseco del Pan. Corrales, Moraleja, Morales y El Cubo de Tierra del Vino."
+ },
+ {
+  "n": 18,
+  "s": "empieza-los-lunes",
+  "t": "Empieza los lunes",
+  "q": "Junta las letras que llevaban los coches de estas tres provincias en las matrículas antiguas, en el orden 1, 2 y 3. Sale algo que empieza los lunes. ¿Qué es?",
+  "a": "Semana",
+  "w": "SE de Sevilla, MA de Málaga y NA de Navarra."
+ },
+ {
+  "n": 19,
+  "s": "la-noche-de-reyes",
+  "t": "La noche de Reyes",
+  "q": "Junta las letras que llevaban los coches de estas cuatro provincias en las matrículas antiguas, en orden. Sale lo que se deja fuera la noche de Reyes. ¿Qué es?",
+  "a": "Zapato",
+  "w": "ZA de Zamora, P de Palencia, A de Alicante y TO de Toledo."
+ },
+ {
+  "n": 20,
+  "s": "tres-letras-y-tres-reyes",
+  "t": "Tres letras y tres reyes",
+  "q": "Es un pueblo de Alicante conocido por sus juguetes, y tiene un monumento a los Reyes Magos. Su nombre tiene tres letras y se lee igual del derecho y del revés. ¿Cuál es?",
+  "a": "Ibi",
+  "w": "El monumento se inauguró la víspera de Reyes de 1975."
+ },
+ {
+  "n": 21,
+  "s": "un-trozo-suelto",
+  "t": "Un trozo suelto",
+  "q": "El trozo negro está entre Cuenca y Teruel, pero no es de ninguna de las dos. Es de una provincia con playa. ¿De cuál?",
+  "a": "De Valencia",
+  "w": "Es el Rincón de Ademuz: siete pueblos separados del resto de su provincia."
+ },
+ {
+  "n": 22,
+  "s": "cuatro-amigos-gallegos",
+  "t": "Cuatro amigos gallegos",
+  "q": "Ana, Bruno, Carmen y Dani viven en Galicia, cada uno en una provincia. La de Ana no tiene mar. La de Bruno no toca la de Ana. La de Carmen toca Portugal. ¿Dónde vive Dani?",
+  "a": "En Lugo",
+  "w": "Ana vive en Ourense, la única sin mar. Bruno, en A Coruña, la única que no toca Ourense. Carmen, en Pontevedra."
+ },
+ {
+  "n": 23,
+  "s": "lo-mas-lejos-del-mar",
+  "t": "Lo más lejos del mar",
+  "q": "¿Qué capital de provincia está más lejos del mar?",
+  "a": "Toledo",
+  "w": "Está a casi 320 kilómetros del mar. Después van Madrid y Ávila."
+ },
+ {
+  "n": 24,
+  "s": "nacio-en-un-agujero",
+  "t": "Nació en un agujero",
+  "q": "Esta es la provincia de Zaragoza. Los dos agujeros son de Navarra. En el grande nació un hombre que ganó el Nobel. ¿Quién fue?",
+  "a": "Santiago Ramón y Cajal",
+  "w": "Nació en Petilla de Aragón en 1852. El pueblo es de Navarra y está rodeado por la provincia de Zaragoza."
+ },
+ {
+  "n": 25,
+  "s": "ocho-vecinas",
+  "t": "Ocho vecinas",
+  "q": "Ninguna provincia toca a más de ocho. Con ocho vecinas solo hay dos. ¿Cuáles son?",
+  "a": "Burgos y Zaragoza",
+  "w": "Burgos toca con Cantabria, Bizkaia, Álava, La Rioja, Soria, Segovia, Valladolid y Palencia. Zaragoza, con Navarra, Huesca, Lleida, Tarragona, Teruel, Guadalajara, Soria y La Rioja."
+ },
+ {
+  "n": 26,
+  "s": "les-falta-algo",
+  "t": "Les falta algo",
+  "q": "Burgos, León, Lugo, Ourense, Teruel y Toledo. A los nombres de estas seis provincias les falta algo que tienen los de todas las demás. ¿Qué es?",
+  "a": "La letra A",
+  "w": "Todas las demás provincias la llevan al menos una vez."
+ },
+ {
+  "n": 27,
+  "s": "el-mapa-en-el-espejo",
+  "t": "El mapa en el espejo",
+  "q": "Este mapa de España está visto en un espejo. ¿Qué capital de provincia es el punto?",
+  "a": "Albacete",
+  "w": "En el espejo sale a la izquierda, pero Albacete está al sureste."
+ },
+ {
+  "n": 28,
+  "s": "un-pie-a-cada-lado",
+  "t": "Un pie a cada lado",
+  "q": "Estoy en una playa española, con un pie en el hemisferio este y el otro en el oeste. Solo se puede hacer en dos provincias. ¿Cuáles son?",
+  "a": "Castellón y Alicante",
+  "w": "El meridiano de Greenwich baja desde Huesca, sale al mar por Castellón y vuelve a cruzar la costa en Alicante."
+ },
+ {
+  "n": 29,
+  "s": "sobra-una-frontera",
+  "t": "Sobra una frontera",
+  "q": "En este mapa sobra una frontera: hay una provincia partida en dos. ¿Cuál es?",
+  "a": "Badajoz",
+  "w": "La línea que sobra la corta de norte a sur."
+ },
+ {
+  "n": 30,
+  "s": "debajo-de-tus-pies",
+  "t": "Debajo de tus pies",
+  "q": "Lo negro es lo que hay justo al otro lado de la Tierra, dibujado encima de España. ¿Qué país es?",
+  "a": "Nueva Zelanda",
+  "w": "Un túnel recto desde Madrid que pasara por el centro de la Tierra saldría en su isla Norte."
+ },
+ {
+  "n": 31,
+  "s": "da-leche-y-flota",
+  "t": "Da leche y flota",
+  "q": "En Córdoba hay un pueblo que da leche. Con las mismas letras, en otro orden, se escribe uno de Soria que flota. ¿Cuáles son?",
+  "a": "Cabra y Barca",
+  "w": "Cabra está al sur de la ciudad de Córdoba. Barca, cerca de Almazán."
+ },
+ {
+  "n": 32,
+  "s": "menos-gente-que-en-1900",
+  "t": "Menos gente que en 1900",
+  "q": "Varias provincias del interior tienen hoy menos habitantes que en 1900. Con mar solo hay una. ¿Cuál es?",
+  "a": "Lugo",
+  "w": "Tenía más de 465.000 habitantes en 1900 y tiene 327.891 en 2026."
+ },
+ {
+  "n": 33,
+  "s": "uno-de-los-tres-miente",
+  "t": "Uno de los tres miente",
+  "q": "Ana, Berto y Carla viven en Aragón, cada uno en una provincia, y uno de los tres miente. Ana dice: «La mía toca Francia». Berto: «La mía toca las otras dos». Carla: «La mía no toca Francia». ¿Quién miente?",
+  "a": "Berto",
+  "w": "Si Berto dijera la verdad, viviría en Zaragoza. Entonces Ana y Carla dirían las dos la verdad o mentirían las dos. Ana vive en Huesca, Berto en Teruel y Carla en Zaragoza."
+ },
+ {
+  "n": 34,
+  "s": "la-grande-y-la-pequena",
+  "t": "La grande y la pequeña",
+  "q": "Badajoz es la provincia más grande y Gipuzkoa, la más pequeña. ¿Cuántas veces más grande es Badajoz: cinco, ocho u once?",
+  "a": "Once veces",
+  "w": "Badajoz mide unos 21.770 kilómetros cuadrados. Gipuzkoa, unos 1.980."
+ },
+ {
+  "n": 35,
+  "s": "va-en-la-ensalada",
+  "t": "Va en la ensalada",
+  "q": "Junta las letras que llevaban los coches de estas tres provincias en las matrículas antiguas, en el orden 1, 2 y 3. Sale algo que va en la ensalada. ¿Qué es?",
+  "a": "Tomate",
+  "w": "TO de Toledo, MA de Málaga y TE de Teruel."
+ },
+ {
+  "n": 36,
+  "s": "pasa-por-las-cinco",
+  "t": "Pasa por las cinco",
+  "q": "Pasa por Soria, Burgos, Valladolid, Zamora y Salamanca, en ese orden. Después se va a Portugal y no vuelve. ¿Qué es?",
+  "a": "El Duero",
+  "w": "Nace en Soria y llega al mar en Oporto."
+ },
+ {
+  "n": 37,
+  "s": "no-se-ve-nada",
+  "t": "No se ve nada",
+  "q": "Con las letras de un pueblo de Jaén, famoso por una batalla, se escribe el nombre de uno de Huelva. Y ese nombre no deja ver nada. ¿Cuáles son?",
+  "a": "Bailén y Niebla",
+  "w": "La batalla de Bailén fue en 1808, contra el ejército de Napoleón."
+ },
+ {
+  "n": 38,
+  "s": "de-badajoz-a-toledo",
+  "t": "De Badajoz a Toledo",
+  "q": "¿Se puede pasar de la provincia de Badajoz a la de Toledo sin pisar ninguna otra?",
+  "a": "Sí",
+  "w": "Se tocan a lo largo de unos nueve kilómetros, entre Cáceres y Ciudad Real."
+ },
+ {
+  "n": 39,
+  "s": "capitales-sin-provincia",
+  "t": "Capitales sin provincia",
+  "q": "Dos ciudades son la capital de su comunidad autónoma y no son capital de provincia. ¿Cuáles?",
+  "a": "Santiago de Compostela y Mérida",
+  "w": "Santiago está en la provincia de A Coruña y Mérida, en la de Badajoz."
+ },
+ {
+  "n": 40,
+  "s": "dos-letras",
+  "t": "Dos letras",
+  "q": "Es un pueblo de Bizkaia con playa. Su nombre tiene solo dos letras, y se dice para dar ánimos. ¿Cuál es?",
+  "a": "Ea",
+  "w": "Es el único municipio de España con un nombre de dos letras."
+ },
+ {
+  "n": 41,
+  "s": "no-cabe-en-la-banera",
+  "t": "No cabe en la bañera",
+  "q": "Junta las letras que llevaban los coches de estas cuatro provincias en las matrículas antiguas, en orden. Sale un animal que no cabe en la bañera. ¿Cuál es?",
+  "a": "Ballena",
+  "w": "BA de Badajoz, L de Lleida, LE de León y NA de Navarra."
+ },
+ {
+  "n": 42,
+  "s": "la-ene-de-espana",
+  "t": "La eñe de España",
+  "q": "España se escribe con eñe. ¿Qué provincia también?",
+  "a": "A Coruña",
+  "w": "Logroño también lleva eñe, pero es una ciudad: su provincia es La Rioja."
+ },
+ {
+  "n": 43,
+  "s": "cuatro-hermanas-catalanas",
+  "t": "Cuatro hermanas catalanas",
+  "q": "Eva, Marta, Nuria y Olga viven en Cataluña, cada una en una provincia. La de Eva toca las otras tres. La de Nuria no tiene mar. La de Marta toca Francia. ¿Dónde vive Olga?",
+  "a": "En Tarragona",
+  "w": "Nuria vive en Lleida, la única sin mar. Eva, en Barcelona, la otra que toca a todas. Marta, en Girona."
+ },
+ {
+  "n": 44,
+  "s": "mitad-y-mitad",
+  "t": "Mitad y mitad",
+  "q": "A un lado, las ocho provincias pintadas. Al otro, todo el resto de España. De algo hay casi lo mismo en los dos lados. ¿De qué?",
+  "a": "De gente",
+  "w": "Viven unos 24,8 millones de personas en cada lado, según el INE."
+ },
+ {
+  "n": 45,
+  "s": "manana-cambia-de-pais",
+  "t": "Mañana cambia de país",
+  "q": "Es una isla. El 31 de enero es de Francia. El 1 de febrero es de España. Y todos los años pasa lo mismo, sin guerras. ¿Cuál es?",
+  "a": "La isla de los Faisanes",
+  "w": "Está en el río Bidasoa, entre Irun y Hendaya. Es seis meses de cada país, por un acuerdo de 1901."
+ }
+]
